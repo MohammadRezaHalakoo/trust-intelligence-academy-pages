@@ -1,0 +1,12 @@
+{
+  "version": "4.0",
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/registry.js": "630a0db701cf52c2609bf8faeb7b5aa45b06928ce84a3011644fbe31b305fd47",
+    "index.html": "eefb845de686ffb9b2b6cf1a45de704edf27abe95a291a4c48f8132ffb94f2a6",
+    "js/academy.js": "b17baf8340666d095a10f124a8823d03d684ae46b25bb316bbb75210f595612d",
+    "js/decision.js": "3f10933ff15f545175ce0b54df2cfffb2f6dc0c36bc8f41808d6d413077684a0",
+    "js/lab.js": "a1e33b3c6aef88a7257e236e62808b643a61ad5c08320d4b791be6c80450a73a",
+    "styles/academy.css": "51e6ca07929c665302e61aaf3a04b1520ad6cfc8a7d15f2ddb04436ba5479bff"
+  }
+}
