@@ -1,10 +1,10 @@
 {
-  "version": "4.0",
+  "version": "4.1",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "data/registry.js": "630a0db701cf52c2609bf8faeb7b5aa45b06928ce84a3011644fbe31b305fd47",
+    "data/registry.js": "a5f1fcfaaecc2d54ee55d1e809540914cc64bf56fa21db4feeece941d3862f6b",
     "index.html": "eefb845de686ffb9b2b6cf1a45de704edf27abe95a291a4c48f8132ffb94f2a6",
-    "js/academy.js": "b17baf8340666d095a10f124a8823d03d684ae46b25bb316bbb75210f595612d",
+    "js/academy.js": "b1bcb5de2b95c32391c524da71ebbde650d7ef12dab05f24f3176f18325e49b4",
     "js/decision.js": "3f10933ff15f545175ce0b54df2cfffb2f6dc0c36bc8f41808d6d413077684a0",
     "js/lab.js": "a1e33b3c6aef88a7257e236e62808b643a61ad5c08320d4b791be6c80450a73a",
     "styles/academy.css": "51e6ca07929c665302e61aaf3a04b1520ad6cfc8a7d15f2ddb04436ba5479bff"
