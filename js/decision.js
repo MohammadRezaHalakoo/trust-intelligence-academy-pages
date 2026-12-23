@@ -16,7 +16,7 @@
     const items=role==='pm'?registry.pmRoadmap.map(s=>({id:s.id,title:s.title,refs:s.refs,task:s.artifact,hours:3})):role==='manager'||role==='engineer'?registry.plan.map(s=>({id:'week-'+s.week,title:s.title,refs:role==='manager'?s.mrefs:s.erefs,task:s.deliverable,hours:s.study})):null;
     if(!items) throw Error('نقش');
     const eligible=r=>r&&r.verified&&['رایگان تأییدشده','محتوای عمومی'].includes(r.access)&&r.type!=='الگوی طراحی دوره';
-    return items.map(x=>{const refs=x.refs.map(id=>byId.get(id)).filter(Boolean);const core=refs.filter(eligible).slice(0,h<=2?1:2);return {...x,core:core.map(r=>r.id),optional:refs.filter(r=>!core.includes(r)).map(r=>r.id),weeks:Math.max(1,Math.ceil(x.hours/h))}});
+    return items.map(x=>{const refs=x.refs.map(id=>byId.get(id)).filter(Boolean);const core=refs.filter(eligible).slice(0,h<=2?1:2);const ext=registry.learningExtensions;const extra=role==='pm'?null:ext?.road?.find(w=>'week-'+w.week===x.id);const modules=role==='pm'?ext?.pmOptional?.[x.id]||[]:extra?.modules||[];const supplementRefs=extra?.refs||modules.flatMap(id=>registry.atlas.find(m=>m.id===id)?.refs||[]);const optional=[...new Set([...refs.filter(r=>!core.includes(r)).map(r=>r.id),...supplementRefs])].filter(id=>byId.has(id)&&!core.some(r=>r.id===id));return {...x,core:core.map(r=>r.id),optional,modules,supplement:extra?{minutes:extra.optionalMinutes,exercise:role==='manager'?extra.manager:extra.engineer,deliverable:extra.deliverable}:null,weeks:Math.max(1,Math.ceil(x.hours/h))}});
   }
   return Object.freeze({roi,studyPlan,number});
 });

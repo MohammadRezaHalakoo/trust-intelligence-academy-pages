@@ -1,12 +1,12 @@
 {
-  "version": "4.1",
+  "version": "4.2",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "data/registry.js": "a5f1fcfaaecc2d54ee55d1e809540914cc64bf56fa21db4feeece941d3862f6b",
+    "data/registry.js": "3ea892bd8136295f5e0e8e0758f0ac89fb8566736c6d022a2c5b054f0ea350e1",
     "index.html": "eefb845de686ffb9b2b6cf1a45de704edf27abe95a291a4c48f8132ffb94f2a6",
-    "js/academy.js": "b1bcb5de2b95c32391c524da71ebbde650d7ef12dab05f24f3176f18325e49b4",
-    "js/decision.js": "3f10933ff15f545175ce0b54df2cfffb2f6dc0c36bc8f41808d6d413077684a0",
-    "js/lab.js": "a1e33b3c6aef88a7257e236e62808b643a61ad5c08320d4b791be6c80450a73a",
-    "styles/academy.css": "51e6ca07929c665302e61aaf3a04b1520ad6cfc8a7d15f2ddb04436ba5479bff"
+    "js/academy.js": "05a169ac0d91df9ed906b264f534d1e6169e54b04843199d6840cf960bf0bf23",
+    "js/decision.js": "b5b1b861287b71704c40533e6e8a6ece1649c27cca019fbbc9535f4c282115fc",
+    "js/lab.js": "718b60ff35a665bd30db98ea1f5c3518d1aa23dbc93a4d16683f59c2a76ebdbc",
+    "styles/academy.css": "168fe8d9d2cafc8dbf0060a617e9d19071e334229c12b6ff03c0df9f8620bfdf"
   }
 }
