@@ -113,3 +113,5 @@ h1[tabindex="-1"]:focus,#choose-path[tabindex="-1"]:focus{outline:none}
 #atlasMatches button,.tree button,.tree summary{min-height:44px}
 .node:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
 @media(max-width:620px){.graph-relations li{grid-template-columns:1fr}.graph-relations li b{text-align:start}.toolbar select,.toolbar input{max-width:100%;min-width:0}.toolbar>*{max-width:100%}.home-library form button{width:auto;flex:1}.tree details{overflow-wrap:anywhere}.top .nav button{flex:1 1 43%}}
+/* WCAG AA: retain brand teal for decoration, use darker readable accent for text. */
+.approach .label,.footer button,.chapter-num{color:var(--accent)}
