@@ -60,7 +60,7 @@ main:focus{outline:none}.nav button{min-height:44px}.nav button[aria-current=pag
 .hero-v3{background:#102B3B;border:1px solid #284d58;min-height:300px;align-items:center;gap:40px;padding:42px}
 .hero-v3 h1{font-size:clamp(2rem,4vw,3.8rem);line-height:1.28;max-width:780px}.hero-v3 .hero-note{color:#c6d9df;font-size:.95rem;margin-top:12px}
 .hero-v3 .hero-graphic{align-self:stretch}.academy-map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:360px}.academy-map>div{background:#1b3d48;border:1px solid #39616d;border-radius:12px;min-height:76px;padding:12px}.academy-map strong{display:block;color:#e6f4f0;font-size:.95rem}.academy-map small{display:block;color:#acd0d1;line-height:1.5;font-size:.8rem}.academy-map>div:nth-child(3){border-color:#eabf50}.academy-map>div:last-child{background:#EABF50;color:#102b3b;border-color:#EABF50}.academy-map>div:last-child strong,.academy-map>div:last-child small{color:#102b3b}
-.path-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:12px 0 30px}
+.path-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:12px 0 30px}
 .path-card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-height:270px;border-top:4px solid var(--accent);padding:24px;position:relative}
 .path-card:nth-child(2){border-top-color:#6D86A7}.path-card:nth-child(3){border-top-color:#C99B32}
 .path-card h3{font-size:1.3rem;line-height:1.55}.path-card p{flex:1}
@@ -96,3 +96,6 @@ h1[tabindex="-1"]:focus,#choose-path[tabindex="-1"]:focus{outline:none}
 
 /* V4.2: shared curricular extensions */
 .genai-study{margin:12px 0;padding:14px;border-inline-start:3px solid var(--accent,#0d9488);box-shadow:none}.genai-study p{margin:8px 0}.genai-study .source-list{margin:8px 0}.genai-study .source-link{overflow-wrap:anywhere}.project .genai-study{margin:12px 0 0}.toolbar select[aria-label="انتخاب ماژول گراف"]{max-width:min(100%,36rem)}
+
+/* V4.3 Creative Studio; retain existing responsive breakpoint rules. */
+.creative-checklist{display:grid;gap:.45rem;margin-top:1rem}.creative-checklist>div{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;border-bottom:1px solid var(--border,#95a3af55);padding:.55rem 0}.creative-checklist label,.creative-progress-card label{display:flex;align-items:center;gap:.6rem}.creative-checklist input,.creative-progress-card input{width:1.15rem;height:1.15rem;accent-color:#278a83}.creative-progress-card{margin-top:1.1rem}
