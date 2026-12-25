@@ -115,3 +115,11 @@ h1[tabindex="-1"]:focus,#choose-path[tabindex="-1"]:focus{outline:none}
 @media(max-width:620px){.graph-relations li{grid-template-columns:1fr}.graph-relations li b{text-align:start}.toolbar select,.toolbar input{max-width:100%;min-width:0}.toolbar>*{max-width:100%}.home-library form button{width:auto;flex:1}.tree details{overflow-wrap:anywhere}.top .nav button{flex:1 1 43%}}
 /* WCAG AA: retain brand teal for decoration, use darker readable accent for text. */
 .approach .label,.footer button,.chapter-num{color:var(--accent)}
+
+/* V4.5: learner dashboard and explicit, role-specific completion. */
+.home-library{padding:16px 20px;gap:12px;margin:0 0 24px}.home-library h2{font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.55}.home-library p{font-size:.875rem;line-height:1.7}.home-library form{min-width:0}.home-library input{min-height:44px}
+.core-progress-summary{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center;gap:18px;margin:0 0 18px;padding:20px;box-shadow:none;border-inline-start:4px solid var(--accent)}
+.core-progress-summary h2{font-size:1.4rem}.core-progress-summary progress{display:block;width:100%;height:12px;margin:8px 0;accent-color:var(--accent)}.core-progress-summary .small{max-width:65ch}
+.core-next{display:grid;gap:8px;align-content:center;min-width:0}.core-next b{overflow-wrap:anywhere}.core-next button{min-height:44px;white-space:normal}.core-next button:disabled{opacity:.65;cursor:default}
+.core-done-label{display:flex;align-items:center;gap:12px;padding:12px;min-height:48px;margin-top:12px;border:1px solid var(--line);border-radius:8px;background:var(--soft);cursor:pointer;color:var(--ink)}.core-done-label input{width:24px;height:24px;min-width:24px;margin:0;accent-color:var(--accent)}.core-done-label:focus-within{outline:2px solid var(--focus);outline-offset:3px}.roadcard{scroll-margin-top:12px}
+@media(max-width:620px){.core-progress-summary{grid-template-columns:1fr;padding:16px;gap:14px}.core-next button{width:100%}.home-library{padding:14px;margin-bottom:16px}.home-library form{gap:6px}.home-library form button{min-width:0}}
