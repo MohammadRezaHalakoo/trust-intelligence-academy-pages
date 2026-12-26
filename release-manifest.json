@@ -1,12 +1,12 @@
 {
-  "version": "4.7",
+  "version": "4.8",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "data/registry.js": "afd3efc76cde153f4cdda1f919cca3dc7c6b84e74685ea6f394d3feed691c564",
-    "index.html": "06d8727b31ce507aa08f70d717608b7103f980289823c357ef07510cb1b77843",
-    "js/academy.js": "790eb66c88ef7f6125e54fdbfeaa34b8d1dbf2ed3a5cb92eb26732552b24ca76",
+    "index.html": "b93dbb57b59d53ed0362eb38b5d7433097e42c7c0e29220316048ade97c55d2f",
+    "js/academy.js": "66fb88e2c1466f17fc5d68224f1aca9ddb798a6196a133582b4c59282dd630fc",
     "js/decision.js": "ff1585b5b0fbd7d73b1c7b39caf68fe62ea7bf4238bbb7bab467704ef958d8f4",
     "js/lab.js": "9682675b31cb9afadc7826aa673171ded97d50c4ed77fb6ac94cc6aa635356b0",
-    "styles/academy.css": "88739b5178826df1daea55feee8171bbe2ceebec9ba2cf1bcd8e48f5b6aff483"
+    "styles/academy.css": "4fbb36bcfb4bb7b59ab3e6cf79b4704a4277cf2d7b7cc5913ae10ac4e10415c9"
   }
 }
