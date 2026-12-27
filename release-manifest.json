@@ -3,10 +3,11 @@
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "data/registry.js": "5b9407e48ce9c53a0cb7b08505b1c9b53e3885da8f0cb4468c4ac80f572f10d4",
-    "index.html": "f960aa7bf61f43d1bbc4ba14414276c81a004b1e8e8a5d6c7d342e71dd189a01",
+    "index.html": "401051eb4753ff21f3cd23b71f2c29b2b29730003c6aec5fa081cfaf7f84e8a3",
     "js/academy.js": "a04687bfb81ae6450d1b5496db4bf4d938168577ccda3b4fc9216ce835a0473c",
     "js/decision.js": "ff1585b5b0fbd7d73b1c7b39caf68fe62ea7bf4238bbb7bab467704ef958d8f4",
     "js/lab.js": "9682675b31cb9afadc7826aa673171ded97d50c4ed77fb6ac94cc6aa635356b0",
+    "sitemap.xml": "317ce1f59ac5c76ae8546a38235fc8f2598777bf49c84aae9ce6af48daee3a15",
     "styles/academy.css": "db3801e7f62f8310700a1f0f1700250449c6e4d5146978db9bfb7ae1e83b5ae0"
   }
 }
