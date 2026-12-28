@@ -213,3 +213,9 @@ html[data-theme=dark] .learning-dashboard{--ld-ink:#eef3ed;--ld-muted:#c6d3cb;--
 .learning-journey{border-radius:14px;padding:17px;gap:9px}.learning-journey h3{font-size:1rem}.learning-count{font-size:.86rem;color:var(--ld-muted)}.learning-journey .learning-action{margin-block-start:auto}.learning-privacy{padding:8px 0;font-size:.86rem!important}
 @media(max-width:850px){.learning-bento{grid-template-columns:repeat(2,minmax(0,1fr))}.learning-tile{grid-column:auto}.learning-welcome{grid-column:1/-1}.learning-journeys{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){.learning-bento,.learning-journeys{grid-template-columns:minmax(0,1fr)}.learning-tile{grid-column:auto;padding:17px;gap:9px;border-radius:15px}.learning-welcome{min-height:300px;padding-block-end:116px}.learning-welcome-copy{max-width:100%;padding:0 0 5px}.learning-landscape{width:100%;max-height:170px}.learning-languages button{padding-inline:9px}.learning-top{gap:7px}.learning-intro{padding:14px 0 18px}.learning-numbers{gap:6px}.learning-numbers strong{font-size:1.5rem}}
+
+/* V5 Persian typography: preserve the licensed Vazirmatn face and RTL shaping. */
+:lang(fa):is(h1,h2,h3,h4){letter-spacing:normal}
+.editorial-home h1{line-height:1.4}
+.editorial-home p,.path-grid .path-card p{line-height:1.85}
+@media(max-width:600px){.path-grid .path-card p{font-size:1rem}}
