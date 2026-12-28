@@ -1,13 +1,16 @@
 {
-  "version": "4.9",
+  "version": "4.9.1",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "assets/Vazirmatn-AUTHORS.txt": "b57746a5f7002c0974c76c32af74079ff7ef1aaf8f35495e9409cfa1eb11e1ca",
+    "assets/Vazirmatn-OFL.txt": "17e355067c8284f47743a1ee3b1ef7ff684ff0601eda357f9353b10b3016ab31",
+    "assets/Vazirmatn-Variable.woff2": "4e3fa217d38fdafc1fea4414ceb58ca5e662cf0ab5fa735a8c8c20e8b42cad92",
     "data/registry.js": "5b9407e48ce9c53a0cb7b08505b1c9b53e3885da8f0cb4468c4ac80f572f10d4",
-    "index.html": "401051eb4753ff21f3cd23b71f2c29b2b29730003c6aec5fa081cfaf7f84e8a3",
+    "index.html": "966d41b7dca415c33c2a98296f3bdf936d7feffe95320d5d82d5446410a28058",
     "js/academy.js": "a04687bfb81ae6450d1b5496db4bf4d938168577ccda3b4fc9216ce835a0473c",
     "js/decision.js": "ff1585b5b0fbd7d73b1c7b39caf68fe62ea7bf4238bbb7bab467704ef958d8f4",
     "js/lab.js": "9682675b31cb9afadc7826aa673171ded97d50c4ed77fb6ac94cc6aa635356b0",
     "sitemap.xml": "317ce1f59ac5c76ae8546a38235fc8f2598777bf49c84aae9ce6af48daee3a15",
-    "styles/academy.css": "db3801e7f62f8310700a1f0f1700250449c6e4d5146978db9bfb7ae1e83b5ae0"
+    "styles/academy.css": "27c8438f0caa70de542f3d669fa90624c88ce472153b765eaf8fca445714212a"
   }
 }
