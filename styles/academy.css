@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+@font-face{font-family:Vazirmatn;src:url('../assets/Vazirmatn-Variable.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
 :root{color-scheme:light;--bg:#F5F3ED;--panel:#fff;--ink:#102B3B;--muted:#60717d;--line:#dbe1dc;--teal:#0D9488;--gold:#EABF50;--soft:#eaf4f1;--navy:#102B3B;--shadow:0 12px 30px #102b3b0a}
 @media(prefers-color-scheme:dark){html[data-theme=system]{color-scheme:dark;--bg:#101b25;--panel:#172735;--ink:#e7eff3;--muted:#aabdc8;--line:#344655;--teal:#58cbbb;--soft:#1d3b3e;--shadow:0 12px 30px #0002}}
 html[data-theme=dark]{color-scheme:dark;--bg:#101b25;--panel:#172735;--ink:#e7eff3;--muted:#aabdc8;--line:#344655;--teal:#58cbbb;--soft:#1d3b3e;--shadow:0 12px 30px #0002}
