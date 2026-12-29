@@ -219,3 +219,7 @@ html[data-theme=dark] .learning-dashboard{--ld-ink:#eef3ed;--ld-muted:#c6d3cb;--
 .editorial-home h1{line-height:1.4}
 .editorial-home p,.path-grid .path-card p{line-height:1.85}
 @media(max-width:600px){.path-grid .path-card p{font-size:1rem}}
+
+/* Original Academy identity: approved unmodified vector on neutral light surface. */
+.mark.academy-brand-mark{background:#fff;border:1px solid #dbe1dc;flex:none;box-sizing:border-box}
+.academy-brand-mark img{display:block;width:32px;height:32px;object-fit:contain}
