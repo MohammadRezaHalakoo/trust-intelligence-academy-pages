@@ -1,1 +1,1 @@
-import('./academy-react-BcNLgl11.js').catch(e=>{console.error('Academy React frontend unavailable',e);window.AcademyLegacy?.render(false)});
+import('./academy-react-DEFVDm9d.js').catch(e=>{console.error('Academy React frontend unavailable',e);document.body.classList.remove('academy-b-layout');for(const selector of ['#academy-global-root','#academy-mobile-root','#academy-b-sidebar-root','.academy-b-top-title'])document.querySelector(selector)?.remove();window.AcademyLegacy?.render(false)});
