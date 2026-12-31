@@ -1,0 +1,20 @@
+/* Shared shell geometry: loaded on initial HTML and retained after the React workspace mounts. */
+html .header .top{padding-inline:24px!important;gap:5px}
+html main#app:not(:has(.study-b)){padding-inline:24px!important}
+html .study-b{padding-inline:24px!important}
+html .header .top > :is(.brand,.theme,.site-nav-toggle,a),
+html .header .top .nav>button,
+html .header .top .nav-overflow>summary{min-height:44px;min-width:44px;box-sizing:border-box}
+html .header .top>a{display:inline-flex;align-items:center}
+html .header .top .theme{flex:none}
+html .header .top .brand{flex:none}
+html .header .top .site-nav-toggle{flex:none}
+@media(max-width:768px){
+  html .header .top{padding-inline:12px!important}
+  html main#app:not(:has(.study-b)),html .study-b{padding-inline:12px!important}
+}
+@media(max-width:360px){
+  html .header .top .brand{width:44px;min-width:44px;justify-content:center}
+  html .header .top .brand .en{display:none}
+  html .header .top .theme{max-width:84px}
+}
