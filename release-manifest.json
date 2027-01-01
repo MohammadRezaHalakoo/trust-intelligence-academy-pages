@@ -3,7 +3,7 @@
   "files": {
     "sitemap.xml": "6784da5df107e9a72b0816f0679def2d9796a343f359737bcb30e7a68368f034",
     "README.md": "8d1bee133093c7940f762bd2d424339d37930746c8abcba7d9bb62c0ff8e3eec",
-    "index.html": "498b1a42b954a0907a3cd0450373b7b9b7b2d043b5b633128b37e541c5d410f5",
+    "index.html": "c9ce8cfc4ec5746fb3abfe62a9b0f4b8c85d861f7d145f518c14b5af143291e0",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "search/search.css": "3afd1cbd7ec8bc50f5bb6fb7ebee7991b0f514032e0781b9945abdb2cbc3641f",
     "search/index.html": "a5801e1a71ea225623453a5338fb67851428c004cdae12df4b9e7379d4696dc6",
@@ -39,7 +39,7 @@
     "frontend-assets/academy-react-BcNLgl11.js": "213534fe71a9b7f4aacdb7b96420d6bf20a0d2f6fb702acffa99bb729790f138",
     "js/decision.js": "ff1585b5b0fbd7d73b1c7b39caf68fe62ea7bf4238bbb7bab467704ef958d8f4",
     "js/lab.js": "9682675b31cb9afadc7826aa673171ded97d50c4ed77fb6ac94cc6aa635356b0",
-    "js/academy.js": "5a50c5a305b8f27ef9c9b85658943ad03e2031526dca7e36d9cfcb6315a94762",
+    "js/academy.js": "7a551c6b07baf4863a87e6feee4dbec0f1d3fe5ae3e29a5d313382dc16109fe3",
     "lessons/x12-3/index.html": "f44a820183bab618c194ae3309929af29d23ae005d3b25b8af570b9a7812056e",
     "lessons/pm4/index.html": "8d7a954a30c1549f18802c9fd21121e83ef4f0dca5a7c1b06ba26238899a10ea",
     "lessons/x10-2/index.html": "46f420d6267f72fb9d539901ebbeb99ea654288a8ed9f550bf64e58af616f5f7",
