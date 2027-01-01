@@ -5,7 +5,7 @@ function setTheme(v){document.documentElement.dataset.theme=v;document.getElemen
 function saveCoreTrack(v){if(!['manager','engineer'].includes(v))return false;track=v;try{localStorage.setItem('trust-track',v)}catch(e){}return true}
 function setTrack(v){if(saveCoreTrack(v))render(false)}
 
-if(location.hash==='#road'){const requestedTrack=new URLSearchParams(location.search).get('track');if(['manager','engineer'].includes(requestedTrack))saveCoreTrack(requestedTrack)}
+if(typeof location!=='undefined'&&location.hash==='#road'){const requestedTrack=new URLSearchParams(location.search).get('track');if(['manager','engineer'].includes(requestedTrack))saveCoreTrack(requestedTrack)}
 function chooseCoreTrack(v){if(saveCoreTrack(v))go('road')}
 function corePlan(role){return role==='engineer'?[...D.plan.slice(0,2),D.plan[10],...D.plan.slice(2,10),D.plan[11]]:D.plan}
 function coreReadProgress(role){if(!['manager','engineer'].includes(role))return {};try{const raw=JSON.parse(localStorage.getItem('halakoo-core-progress-v1:'+role)||'{}');if(!raw||typeof raw!=='object'||Array.isArray(raw))return {};return Object.fromEntries(D.plan.filter(w=>Object.hasOwn(raw,w.week)&&raw[w.week]===true).map(w=>[w.week,true]))}catch(e){return {}}}
