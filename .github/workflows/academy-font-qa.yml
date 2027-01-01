@@ -12,3 +12,9 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - run: python3 .github/academy-font-qa.py
+      - name: Native navigation, target sizes and Escape regression
+        run: |
+          python3 -m venv "$RUNNER_TEMP/academy-nav-qa"
+          "$RUNNER_TEMP/academy-nav-qa/bin/pip" install 'playwright==1.62.0'
+          CHROME_PATH="$(command -v google-chrome)" "$RUNNER_TEMP/academy-nav-qa/bin/python" .github/academy-navigation-qa.py
+
