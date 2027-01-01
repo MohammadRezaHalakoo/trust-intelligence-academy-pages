@@ -54,4 +54,7 @@ if len(sys.argv) == 3 and sys.argv[1] == "--baseline":
     newlink='<link rel="preload" href="assets/Vazirmatn-Variable.woff2" as="font" type="font/woff2" crossorigin>\n<link rel="stylesheet" href="styles/academy.css?v=4.9.1">'
     check(html == old("index.html").decode().replace(oldlink,newlink), "only font preload/cache bust changed in HTML")
 
+check(html.count('data-concept-preview="rag"') == 1 and 'data-pipeline="rag"' not in html, 'SSR dashboard uses one compact concept preview, not a duplicate active pipeline')
+check('href="./lessons/m9/"' in html and (ROOT/'lessons/m9/index.html').is_file(), 'dashboard preview has real static lesson fallback')
+check(len(list((ROOT/'lessons').glob('*/index.html'))) == 79, 'all 79 public static lessons retained')
 print(f"{CHECKS} checks passed")
